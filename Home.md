@@ -37,5 +37,5 @@ An unofficial implementation of `Microsoft.Extensions.Hosting` for [Avalonia](ht
 
 - [GitHub Repository](https://github.com/ScarletKuro/Scarlet.Extensions.Hosting.Avalonia)
 - [NuGet Package](https://www.nuget.org/packages/Scarlet.Extensions.Hosting.Avalonia/)
-- [Changelog](https://github.com/ScarletKuro/Scarlet.Extensions.Hosting.Avalonia/blob/main/CHANGELOG.md)
-- [Samples](https://github.com/ScarletKuro/Scarlet.Extensions.Hosting.Avalonia/tree/main/samples)
+- [Changelog](https://github.com/ScarletKuro/Scarlet.Extensions.Hosting.Avalonia/blob/master/CHANGELOG.md)
+- [Samples](https://github.com/ScarletKuro/Scarlet.Extensions.Hosting.Avalonia/tree/master/samples)
